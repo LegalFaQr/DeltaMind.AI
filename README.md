@@ -1,4 +1,4 @@
-# DriveCoach: AI Performance Debrief (Prototype)
+# DeltaMind.AI: AI Performance Debrief (Prototype)
 
 This is a local, self-contained prototype of the DriveCoach system. It demonstrates the full end-to-end flow:
 1.  **Capture:** Log video and telemetry data.
@@ -64,4 +64,5 @@ This is the final step. It launches the web application.
     ```
 2.  Your web browser will automatically open to `http://localhost:8501`.
 3.  You can now see your "DriveCoach" debrief!
+
 4.  To use the "Ask Your AI Coach" feature, you must get an API key from [OpenAI](https://platform.openai.com/api-keys) and paste it into the input box.
